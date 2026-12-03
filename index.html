@@ -3,32 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f7ee">
+  <meta name="theme-color" content="#faf9f4">
   <meta name="description" content="Jugos y shots detox preparados con ingredientes frescos en Santo Domingo Norte. Ordena o reserva con Mi Mejor Version Detox.">
   <title>Mi Mejor Version Detox | Frescura que se siente</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="announcement">Frescura hecha con cariño en Santo Domingo Norte <span>·</span> Ordena por WhatsApp</div>
   <header class="site-header">
     <a class="brand" href="#inicio" aria-label="Mi Mejor Version Detox, inicio">
       <img class="brand-logo" src="assets/brand-logo.png" alt="Logo Mi Mejor Versión">
-      <span class="brand-name">DETOX</span>
     </a>
     <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
     <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#categorias">Categorías</a>
       <a href="#productos">Productos</a>
-      <a href="#nosotros">Nuestra esencia</a>
+      <a href="#beneficios">Beneficios</a>
       <a href="#contacto">Contacto</a>
     </nav>
     <div class="header-actions">
-      <button class="icon-button reserve-trigger" type="button">Reservar</button>
+      <a class="header-icon" href="#productos" aria-label="Ver productos">⌕</a>
+      <button class="header-icon reserve-trigger" type="button" aria-label="Hacer una reserva">♙</button>
       <button class="cart-trigger" type="button" aria-label="Abrir carrito">
-        <span class="cart-label">Mi carrito</span><span class="cart-icon" aria-hidden="true">↗</span>
+        <span class="cart-icon" aria-hidden="true">♧</span>
         <span class="cart-count" aria-live="polite">0</span>
       </button>
     </div>
@@ -37,78 +38,74 @@
   <main>
     <section class="hero" id="inicio">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> BUENO PARA TI, HECHO FRESCO</p>
-        <h1>SOMOS EL TIEMPO QUE NO TIENES PARA HACER TUS BATIDOS.</h1>
-        <p class="hero-description">Jugos y shots llenos de color, preparados con ingredientes frescos para acompañarte en tus días.</p>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> FRESCURA PARA TU DÍA</p>
+        <h1>El sabor de lo fresco.<br><em>Listo para disfrutar.</em></h1>
+        <p class="hero-description">Somos el tiempo que no tienes para hacer tus batidos. Jugos y shots preparados para acompañar tus días con mucho sabor.</p>
         <div class="hero-buttons">
-          <a class="button button-dark" href="#productos">Explorar productos <span>↗</span></a>
-          <a class="text-link reserve-trigger" href="#reservar">Haz una reserva <span>→</span></a>
+          <a class="button button-dark" href="#productos">Ver productos <span>↗</span></a>
+          <a class="button button-outline" href="#categorias">Explorar sabores</a>
         </div>
-        <div class="hero-proof"><span class="proof-stars">★★★★★</span><span>Preparado con cariño, pedido por ti</span></div>
+        <div class="hero-proof"><span class="hero-proof-icon">✳</span><span>Preparado con cariño en Santo Domingo Norte</span></div>
       </div>
-      <div class="hero-art" aria-label="Selección colorida de jugos naturales">
-        <div class="hero-sun"></div><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
-        <div class="hero-leaf leaf-one">✳</div><div class="hero-leaf leaf-two">✦</div>
-        <div class="drink drink-orange"><span>☼</span></div>
-        <div class="drink drink-green"><span>✿</span></div>
-        <div class="drink drink-pink"><span>✳</span></div>
-        <div class="fruit fruit-lime"></div><div class="fruit fruit-orange"></div>
-        <div class="hero-sticker"><span>100%</span><small>frescura<br>en cada sorbo</small></div>
-        <p class="art-caption">UN MOMENTO PARA TI <span>✳</span></p>
+      <div class="hero-art" aria-label="Ilustración de jugos frescos y frutas">
+        <div class="hero-halo"></div>
+        <span class="hero-leaf hero-leaf-one">❧</span><span class="hero-leaf hero-leaf-two">❧</span>
+        <div class="hero-bottle hero-bottle-mango"><span class="bottle-cap"></span><span class="hero-bottle-label"><small>MI MEJOR VERSION</small><b>MANGO<br>FRESH</b><i>JUGO NATURAL</i></span></div>
+        <div class="hero-bottle hero-bottle-berry"><span class="bottle-cap"></span><span class="hero-bottle-label"><small>MI MEJOR VERSION</small><b>FRUTOS<br>VIVOS</b><i>JUGO NATURAL</i></span></div>
+        <div class="hero-bottle hero-bottle-green"><span class="bottle-cap"></span><span class="hero-bottle-label"><small>MI MEJOR VERSION</small><b>VERDE<br>VITAL</b><i>JUGO NATURAL</i></span></div>
+        <div class="hero-bottle hero-bottle-citrus"><span class="bottle-cap"></span><span class="hero-bottle-label"><small>MI MEJOR VERSION</small><b>CITRUS<br>FRESH</b><i>JUGO NATURAL</i></span></div>
+        <span class="hero-fruit hero-fruit-orange">✺</span><span class="hero-fruit hero-fruit-lime">✳</span><span class="hero-fruit hero-fruit-berry">●</span>
+        <span class="hero-art-note">FRESCO <b>·</b> SABROSO <b>·</b> PARA TI</span>
       </div>
-      <div class="hero-bottom-note"><span>01 — 03</span><span>DESLIZA PARA DESCUBRIR <b>↓</b></span></div>
     </section>
 
-    <section class="benefits" aria-label="Nuestra promesa">
-      <div><span class="benefit-icon">✿</span><span><b>Ingredientes frescos</b><small>Seleccionados con cuidado</small></span></div>
-      <div><span class="benefit-icon">◉</span><span><b>Hecho al momento</b><small>Frescura en cada pedido</small></span></div>
-      <div><span class="benefit-icon">⌂</span><span><b>Recoge o coordina</b><small>Estamos en Santo Domingo Norte</small></span></div>
-      <div><span class="benefit-icon">♡</span><span><b>Un gusto que hace bien</b><small>Disfruta a tu manera</small></span></div>
+    <section class="benefits" id="beneficios" aria-label="Lo que puedes esperar">
+      <div><span class="benefit-icon">✿</span><span><b>Ingredientes seleccionados</b><small>Frutas y vegetales para disfrutar</small></span></div>
+      <div><span class="benefit-icon">◉</span><span><b>Preparados frescos</b><small>Consulta disponibilidad al ordenar</small></span></div>
+      <div><span class="benefit-icon">⌂</span><span><b>Recoge o coordina</b><small>Santo Domingo Norte</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><b>Pedido fácil</b><small>Te atendemos por WhatsApp</small></span></div>
+    </section>
+
+    <section class="category-section" id="categorias">
+      <div class="section-heading section-heading-centered">
+        <p class="eyebrow">EXPLORA</p><h2>¿Qué se te antoja hoy?</h2>
+      </div>
+      <div class="category-tabs" role="group" aria-label="Filtrar productos por categoría">
+        <button class="category-tab active" data-category="Todos"><span class="category-illustration category-all"><i></i><i></i><i></i></span><b>Todo</b></button>
+        <button class="category-tab" data-category="Jugos"><span class="category-illustration category-green"><i></i></span><b>Jugos</b></button>
+        <button class="category-tab" data-category="Shots"><span class="category-illustration category-orange"><i></i></span><b>Shots</b></button>
+        <button class="category-tab" data-category="Combos"><span class="category-illustration category-mix"><i></i><i></i><i></i></span><b>Combos</b></button>
+      </div>
     </section>
 
     <section class="shop-section section-wrap" id="productos">
       <div class="section-heading">
-        <div><p class="eyebrow">ELIGE ALGO BUENO PARA TI</p><h2>Frescura en el menú<span>.</span></h2></div>
-        <p>Un antojo natural, una pausa refrescante o tu nuevo favorito de todos los días.</p>
-      </div>
-      <div class="shop-toolbar">
-        <div class="category-tabs" role="group" aria-label="Filtrar productos">
-          <button class="category-tab active" data-category="Todos">Todos <span>08</span></button>
-          <button class="category-tab" data-category="Jugos">Jugos</button>
-          <button class="category-tab" data-category="Shots">Shots</button>
-          <button class="category-tab" data-category="Combos">Combos</button>
-        </div>
-        <label class="search-box"><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Buscar algo rico..." aria-label="Buscar productos"></label>
+        <div><p class="eyebrow">HECHOS PARA DISFRUTAR</p><h2>Los favoritos del menú</h2></div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Buscar un sabor..." aria-label="Buscar productos"></label>
       </div>
       <div class="product-grid" id="product-grid" aria-live="polite"></div>
       <p class="empty-state" id="empty-state" hidden>No encontramos productos con esa búsqueda. Prueba con otra palabra.</p>
-      <p class="product-note">Los productos se preparan frescos. Consulta ingredientes y disponibilidad al confirmar tu pedido.</p>
+      <p class="product-note">Precios y productos de muestra. Confirma disponibilidad e ingredientes al hacer tu pedido.</p>
     </section>
 
-    <section class="story-section" id="nosotros">
-      <div class="story-art">
-        <div class="story-circle circle-back"></div><div class="story-circle circle-front"></div>
-        <div class="story-fruit fruit-story-one">✿</div><div class="story-fruit fruit-story-two">✳</div>
-        <div class="story-label">FRESCO<br><b>Y NATURAL</b></div>
-        <div class="story-glass"><span>m</span></div>
+    <section class="promo-section" id="reservar">
+      <div class="promo-copy">
+        <p class="eyebrow">TU PAUSA FRESCA TE ESPERA</p>
+        <h2>Un buen sabor<br>te acompaña <em>donde estés.</em></h2>
+        <p>Elige tus jugos y shots favoritos. Coordinamos contigo la recogida o la entrega.</p>
+        <button class="button button-promo reserve-trigger" type="button">Haz tu reserva <span>↗</span></button>
+        <div class="promo-perks"><span>♡ Pedido personalizado</span><span>⌂ Recogida o entrega coordinada</span></div>
       </div>
-      <div class="story-copy">
-        <p class="eyebrow">UN POQUITO MÁS DE NOSOTROS</p>
-        <h2>Cuidarte también<br>puede <em>saber rico.</em></h2>
-        <p>En Mi Mejor Version Detox creemos en hacer espacio para pequeños momentos de bienestar. Por eso preparamos jugos y shots con ingredientes frescos, mucho cariño y ganas de que disfrutes cada sorbo.</p>
-        <p>Estamos en Colinas del Arroyo II y nos encanta ser parte de tus días, una botella a la vez.</p>
-        <a class="text-link" href="#contacto">Conócenos más <span>→</span></a>
+      <div class="promo-art" aria-hidden="true">
+        <div class="promo-orb"></div>
+        <span class="promo-produce produce-orange"></span><span class="promo-produce produce-lime"></span><span class="promo-produce produce-berry"></span>
+        <div class="promo-bottle"></div>
+        <span class="promo-seal">FRESCO<br><b>PARA TI</b></span>
       </div>
-    </section>
-
-    <section class="cta-band" id="reservar">
-      <div><p class="eyebrow">¿TIENES UNA FECHA ESPECIAL?</p><h2>Tu momento fresco,<br><em>lo coordinamos juntos.</em></h2></div>
-      <div class="cta-side"><p>Escríbenos para reservar productos o conversar sobre lo que necesitas. ¡Estamos para ayudarte!</p><button class="button button-light reserve-trigger" type="button">Hacer una reserva <span>↗</span></button></div>
-      <span class="cta-spark">✳</span>
     </section>
 
     <section class="contact-section section-wrap" id="contacto">
-      <div><p class="eyebrow">AQUÍ ESTAMOS PARA TI</p><h2>Hablemos<span>.</span></h2><p>¿Tienes una pregunta sobre los productos o tu pedido? Escríbenos, con gusto te ayudamos.</p></div>
+      <div><p class="eyebrow">AQUÍ ESTAMOS PARA TI</p><h2>Hablemos<span>.</span></h2><p>¿Tienes una pregunta sobre los productos o tu pedido? Escríbenos, con gusto te ayudamos.</p><button class="button button-dark reserve-trigger" type="button">Consultar por WhatsApp <span>↗</span></button></div>
       <div class="contact-details">
         <a href="https://wa.me/18098780029" target="_blank" rel="noreferrer"><span>WHATSAPP</span>+1 (809) 878-0029 ↗</a>
         <a href="mailto:mimejorversion1detox@gmail.com"><span>CORREO</span>mimejorversion1detox@gmail.com ↗</a>

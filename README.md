@@ -1,6 +1,6 @@
 # Mi Mejor Version Detox
 
-Sitio web adaptable para el catálogo de jugos y shots detox de Mi Mejor Version Detox.
+Sitio web adaptable para el catálogo de jugos y shots de Mi Mejor Version Detox, con una tienda visual de frutas y sabores.
 
 ## Abrir el sitio
 
@@ -9,6 +9,7 @@ Abre `index.html` en un navegador moderno. El sitio funciona como página estát
 ## Funcionalidades
 
 - Catálogo con búsqueda y filtros por categoría.
+- Portada visual, categorías y tarjetas de productos adaptables a pantallas móviles.
 - Carrito guardado en el navegador.
 - Formularios para enviar pedidos y reservas por WhatsApp.
 - Datos de contacto y ubicación del negocio.

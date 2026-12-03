@@ -1,13 +1,13 @@
 const WHATSAPP_NUMBER = "18098780029";
 const products = [
-  { id: "verde-vital", name: "Verde Vital", category: "Jugos", price: 250, description: "Una mezcla verde para tus días activos.", color: "juice-green", label: "VERDE<br>VITAL", badge: "FAVORITO" },
+  { id: "verde-vital", name: "Verde Vital", category: "Jugos", price: 250, description: "Una mezcla verde para tus días activos.", color: "juice-green", label: "VERDE<br>VITAL" },
   { id: "sol-tropical", name: "Sol Tropical", category: "Jugos", price: 250, description: "Un sabor alegre con notas tropicales.", color: "juice-orange", label: "SOL<br>TROPICAL" },
   { id: "frutos-vivos", name: "Frutos Vivos", category: "Jugos", price: 275, description: "Frutas con carácter y mucho color.", color: "juice-red", label: "FRUTOS<br>VIVOS" },
   { id: "citrus-fresh", name: "Citrus Fresh", category: "Jugos", price: 250, description: "Toque cítrico para refrescar tu momento.", color: "juice-yellow", label: "CITRUS<br>FRESH" },
-  { id: "shot-ginger", name: "Shot Ginger", category: "Shots", price: 150, description: "Pequeño, intenso y lleno de sabor.", color: "juice-orange", label: "GINGER", badge: "ENERGÍA" },
+  { id: "shot-ginger", name: "Shot Ginger", category: "Shots", price: 150, description: "Pequeño, intenso y lleno de sabor.", color: "juice-orange", label: "GINGER" },
   { id: "shot-verde", name: "Shot Verde", category: "Shots", price: 150, description: "Un shot fresco para disfrutar despacito.", color: "juice-green-dark", label: "SHOT<br>VERDE" },
   { id: "mix-rosado", name: "Mix Rosado", category: "Jugos", price: 275, description: "Una combinación frutal de tono vibrante.", color: "juice-purple", label: "MIX<br>ROSADO" },
-  { id: "combo-frescura", name: "Combo Frescura", category: "Combos", price: 650, description: "Tres sabores para compartir o darte gusto.", color: "juice-mix", label: "COMBO", badge: "PARA COMPARTIR", combo: true }
+  { id: "combo-frescura", name: "Combo Frescura", category: "Combos", price: 650, description: "Tres sabores para compartir o darte gusto.", color: "juice-mix", label: "COMBO", combo: true }
 ];
 
 const money = new Intl.NumberFormat("es-DO", { style: "currency", currency: "DOP", maximumFractionDigits: 0 });
@@ -60,9 +60,9 @@ function renderProducts() {
     <article class="product-card">
       <div class="product-visual">
         <div class="product-doodle" aria-hidden="true"></div>
-        ${product.badge ? `<span class="product-badge">${product.badge}</span>` : ""}
+        <span class="product-badge">${product.category}</span>
         ${bottleMarkup(product)}
-        <button class="add-product" type="button" data-add="${product.id}" aria-label="Agregar ${product.name} al carrito">+</button>
+        <button class="add-product" type="button" data-add="${product.id}" aria-label="Agregar ${product.name} al carrito">Agregar al carrito <span aria-hidden="true">+</span></button>
       </div>
       <div class="product-info">
         <p class="product-category">${product.category}</p>

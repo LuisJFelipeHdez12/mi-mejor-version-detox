@@ -1,0 +1,208 @@
+{% load static %}
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#063f1d">
+  <meta name="description" content="Jugos y shots detox preparados con ingredientes frescos en Santo Domingo Norte. Ordena o reserva con Mi Mejor Version Detox.">
+  <title>Mi Mejor Version Detox | Frescura que se siente</title>
+  <link rel="icon" href="{% static 'favicon.svg' %}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="{% static 'shop/styles.css' %}">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+  <script src="{% static 'shop/app.js' %}" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Mi Mejor Version Detox, inicio">
+      <img class="brand-logo" src="{% static 'brand-logo.png' %}" alt="Logo Mi Mejor Versión">
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <div class="nav-dropdown dropdown">
+        <button class="nav-dropdown-toggle dropdown-toggle" type="button" aria-expanded="false">Comprar</button>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="#categorias">Categorías</a>
+          <a class="dropdown-item" href="#productos">Todos los productos</a>
+          <a class="dropdown-item" href="#reservar">Reservas</a>
+        </div>
+      </div>
+      <div class="nav-dropdown dropdown">
+        <button class="nav-dropdown-toggle dropdown-toggle" type="button" aria-expanded="false">Conócenos</button>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="#beneficios">Beneficios</a>
+          <a class="dropdown-item" href="#contacto">Contacto y ubicación</a>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <a class="header-icon" href="#productos" aria-label="Ver productos"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+      <button class="header-icon reserve-trigger" type="button" aria-label="Hacer una reserva"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 4v4M16 4v4M4 10h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+      <button class="cart-trigger" type="button" aria-label="Abrir carrito">
+        <svg class="cart-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.3" fill="currentColor"/><circle cx="18" cy="20" r="1.3" fill="currentColor"/></svg>
+        <span class="cart-count" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> FRESCURA PARA TU DÍA</p>
+        <h1>Somos el tiempo<br><em>que no tienes</em> para hacer tus batidos.</h1>
+        <p class="hero-description">Disfruta jugos y shots frescos, listos para acompañarte donde estés.</p>
+        <div class="hero-buttons">
+          <a class="button button-dark" href="#productos">Ver productos <span>↗</span></a>
+          <a class="button button-outline" href="#categorias">Explorar sabores</a>
+        </div>
+        <div class="hero-proof"><span class="hero-proof-icon">✳</span><span>Preparado con cariño en Santo Domingo Norte</span></div>
+      </div>
+      <div class="hero-art" aria-label="Botellas de jugo fresco y frutas variadas">
+        <img src="{% static 'reference/hero-fruit-bottles.jpg' %}" alt="Selección colorida de jugos embotellados con frutas frescas">
+        <span class="hero-brand-patch patch-one"><img src="{% static 'brand-logo.png' %}" alt=""><b>Sol Tropical</b></span>
+        <span class="hero-brand-patch patch-two"><img src="{% static 'brand-logo.png' %}" alt=""><b>Mezcla Rosada</b></span>
+        <span class="hero-brand-patch patch-three"><img src="{% static 'brand-logo.png' %}" alt=""><b>Vital Verde</b></span>
+        <span class="hero-brand-patch patch-four"><img src="{% static 'brand-logo.png' %}" alt=""><b>Cítrico Fresco</b></span>
+      </div>
+    </section>
+
+    <section class="benefits" id="beneficios" aria-label="Lo que puedes esperar">
+      <div><span class="benefit-icon">✿</span><span><b>Ingredientes seleccionados</b><small>Frutas y vegetales para disfrutar</small></span></div>
+      <div><span class="benefit-icon">◉</span><span><b>Preparados frescos</b><small>Consulta disponibilidad al ordenar</small></span></div>
+      <div><span class="benefit-icon">⌂</span><span><b>Recoge o coordina</b><small>Santo Domingo Norte</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><b>Pedido fácil</b><small>Te atendemos por WhatsApp</small></span></div>
+    </section>
+
+    <section class="category-section" id="categorias">
+      <div class="section-heading section-heading-centered">
+        <p class="eyebrow">EXPLORA</p><h2>¿Qué se te antoja hoy?</h2>
+      </div>
+      <div class="category-tabs" role="group" aria-label="Filtrar productos por categoría">
+        <button class="category-tab" data-category="Detox"><span class="category-illustration"><img src="{% static 'reference/category-detox.jpg' %}" alt=""></span><b>Detox</b></button>
+        <button class="category-tab" data-category="Inmunidad"><span class="category-illustration"><img src="{% static 'reference/category-immunity.jpg' %}" alt=""></span><b>Inmunidad</b></button>
+        <button class="category-tab" data-category="Energía"><span class="category-illustration"><img src="{% static 'reference/category-energy.jpg' %}" alt=""></span><b>Energía</b></button>
+        <button class="category-tab" data-category="Hidratación"><span class="category-illustration"><img src="{% static 'reference/category-hydration.jpg' %}" alt=""></span><b>Hidratación</b></button>
+        <button class="category-tab" data-category="Proteína"><span class="category-illustration"><img src="{% static 'reference/category-protein.jpg' %}" alt=""></span><b>Proteína</b></button>
+        <button class="category-tab" data-category="Bienestar"><span class="category-illustration"><img src="{% static 'reference/category-wellness.jpg' %}" alt=""></span><b>Bienestar</b></button>
+      </div>
+    </section>
+
+    <section class="shop-section section-wrap" id="productos">
+      <div class="section-heading">
+        <div><p class="eyebrow">LA SELECCIÓN DE LA CASA</p><h2>Nuestros jugos favoritos</h2><button class="show-all-products" type="button">Ver todo el menú <span>↗</span></button></div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Buscar un sabor..." aria-label="Buscar productos"></label>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <div class="product-carousel-controls" id="product-carousel-controls" aria-label="Páginas de productos">
+        <button class="carousel-arrow" id="products-previous" type="button" aria-label="Productos anteriores">‹</button>
+        <div class="carousel-dots" id="product-carousel-dots"></div>
+        <button class="carousel-arrow" id="products-next" type="button" aria-label="Más productos">›</button>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No encontramos productos con esa búsqueda. Prueba con otra palabra.</p>
+      <p class="product-note">Precios de muestra. Confirma disponibilidad e ingredientes al hacer tu pedido.</p>
+    </section>
+
+    <section class="promo-section" id="reservar">
+      <div class="promo-copy">
+        <p class="eyebrow">NOTICIAS Y SABORES FRESCOS</p>
+        <h2>Recibe novedades<br><em>recién exprimidas.</em></h2>
+        <p>Déjanos tu correo y escríbenos por WhatsApp para consultar novedades, sabores y promociones del negocio.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <label class="visually-hidden" for="newsletter-email">Tu correo electrónico</label>
+          <input id="newsletter-email" name="email" type="email" autocomplete="email" required placeholder="Tu correo electrónico">
+          <button type="submit">Consultar <span>↗</span></button>
+        </form>
+        <div class="promo-perks"><span>♡ A tu ritmo</span><span>⌂ Entrega o recogida coordinada</span></div>
+      </div>
+      <div class="promo-art" aria-hidden="true">
+        <img src="{% static 'reference/promo-fresh-produce.jpg' %}" alt="">
+        <span class="promo-brand-patch">MI MEJOR VERSION</span>
+        <span class="promo-seal">FRESCO<br><b>PARA TI</b></span>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contacto">
+      <div><p class="eyebrow">AQUÍ ESTAMOS PARA TI</p><h2>Hablemos<span>.</span></h2><p>¿Tienes una pregunta sobre los productos o tu pedido? Escríbenos, con gusto te ayudamos.</p><button class="button button-dark reserve-trigger" type="button">Consultar por WhatsApp <span>↗</span></button></div>
+      <div class="contact-details">
+        <a href="https://wa.me/18098780029" target="_blank" rel="noreferrer"><span>WHATSAPP</span>+1 (809) 878-0029 ↗</a>
+        <a href="mailto:mimejorversion1detox@gmail.com"><span>CORREO</span>mimejorversion1detox@gmail.com ↗</a>
+        <a href="https://instagram.com/mimejorversiondetox" target="_blank" rel="noreferrer"><span>INSTAGRAM</span>@mimejorversiondetox ↗</a>
+        <p><span>VISÍTANOS</span>Av. Jacobo Majluta, Colinas del Arroyo II,<br>Guaricano, Santo Domingo Norte, Rep. Dom.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#inicio" aria-label="Mi Mejor Version Detox, inicio"><img class="brand-logo" src="{% static 'brand-logo.png' %}" alt="Logo Mi Mejor Versión"><span class="brand-name">DETOX</span></a><p>Frescura para sentirte bien. <span>© <span id="year"></span> Mi Mejor Version Detox</span></p><a href="#inicio">Volver arriba ↑</a></footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="Tu carrito" aria-hidden="true">
+    <div class="panel-heading"><div><p class="eyebrow">TU SELECCIÓN</p><h2>Mi carrito</h2></div><button class="close-button" data-close aria-label="Cerrar carrito">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty"><span>✳</span><h3>Tu carrito está esperando</h3><p>Agrega algo fresco y rico para empezar.</p>    <button class="button button-dark" data-close type="button">Ver productos</button></div>
+    <div class="cart-footer" id="cart-footer">
+      <div class="subtotal-row"><span>Subtotal</span><b id="cart-subtotal">RD$0</b></div>
+      <p>Envío o recogida se coordinan al confirmar.</p>
+      <button class="button button-dark checkout-trigger" type="button">Continuar pedido <span>↗</span></button>
+    </div>
+  </aside>
+
+  <dialog class="form-dialog" id="checkout-dialog">
+    <button class="close-button dialog-close" data-dialog-close aria-label="Cerrar">×</button>
+    <p class="eyebrow">UN PASITO MÁS</p><h2>Completa tu pedido<span>.</span></h2>
+    <p class="dialog-intro">Guardaremos tus datos y productos para que el negocio gestione y confirme disponibilidad, entrega y pago.</p>
+    <form id="checkout-form">
+      {% csrf_token %}
+      <div class="form-grid">
+        <label>Tu nombre<input name="name" autocomplete="name" required placeholder="Nombre y apellido"></label>
+        <label>Teléfono / WhatsApp<input name="phone" type="tel" autocomplete="tel" required placeholder="+1 (809) 000-0000"></label>
+      </div>
+      <label>¿Cómo prefieres recibirlo?
+        <select name="delivery" required><option value="">Selecciona una opción</option><option value="pickup">Recoger en el local</option><option value="delivery">Coordinar entrega</option></select>
+      </label>
+      <label>Forma de pago
+        <select name="payment" required><option value="">Selecciona una opción</option><option value="cardnet">Tarjeta con CardNET — solicitar enlace seguro</option><option value="transfer">Transferencia bancaria — solicitar datos</option><option value="deposit">Depósito — solicitar instrucciones</option><option value="other">Consultar opciones</option></select>
+      </label>
+      <label>Nota para tu pedido <span class="optional">(opcional)</span><textarea name="note" rows="2" placeholder="Detalles, dirección de entrega o alguna pregunta"></textarea></label>
+      <div class="checkout-total"><span>Total estimado</span><b id="checkout-total">RD$0</b></div>
+      <p class="payment-note">Guardaremos tu pedido para que el negocio lo confirme. CardNET se habilitará al completar su integración; nunca ingreses aquí datos de tarjeta.</p>
+      <p class="form-error" id="checkout-error" role="alert" hidden></p>
+      <button class="button button-dark submit-button" type="submit">Guardar pedido <span>↗</span></button>
+    </form>
+    <div class="order-success" id="order-success" hidden role="status">
+      <h3>¡Pedido recibido!</h3><p id="order-success-message"></p>
+      <a class="button button-dark" id="order-whatsapp" href="https://wa.me/18098780029" target="_blank" rel="noreferrer">Confirmar por WhatsApp <span>↗</span></a>
+    </div>
+  </dialog>
+
+  <dialog class="form-dialog" id="reservation-dialog">
+    <button class="close-button dialog-close" data-dialog-close aria-label="Cerrar">×</button>
+    <p class="eyebrow">HAGAMOS UN PLAN FRESCO</p><h2>Cuéntanos tu idea<span>.</span></h2>
+    <p class="dialog-intro">Guardaremos tu solicitud para coordinar la reserva y confirmar disponibilidad contigo.</p>
+    <form id="reservation-form">
+      {% csrf_token %}
+      <div class="form-grid">
+        <label>Tu nombre<input name="name" autocomplete="name" required placeholder="Nombre y apellido"></label>
+        <label>Teléfono / WhatsApp<input name="phone" type="tel" autocomplete="tel" required placeholder="+1 (809) 000-0000"></label>
+      </div>
+      <div class="form-grid">
+        <label>Fecha que tienes en mente<input name="date" type="date" required></label>
+        <label>¿Para cuántas personas?<input name="guests" type="number" min="1" max="500" required placeholder="Ej. 10"></label>
+      </div>
+      <label>¿Qué te gustaría reservar?<textarea name="details" rows="3" required placeholder="Productos, cantidades, ocasión o cualquier detalle"></textarea></label>
+      <p class="form-error" id="reservation-error" role="alert" hidden></p>
+      <button class="button button-dark submit-button" type="submit">Consultar por WhatsApp <span>↗</span></button>
+    </form>
+    <div class="order-success" id="reservation-success" hidden role="status">
+      <h3>¡Solicitud recibida!</h3><p id="reservation-success-message"></p>
+      <a class="button button-dark" id="reservation-whatsapp" href="https://wa.me/18098780029" target="_blank" rel="noreferrer">Confirmar por WhatsApp <span>↗</span></a>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  {{ products|json_script:"product-data" }}
+</body>
+</html>

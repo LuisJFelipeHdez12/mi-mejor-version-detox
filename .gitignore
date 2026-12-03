@@ -3,3 +3,10 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+staticfiles/

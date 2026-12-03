@@ -37,7 +37,7 @@ CardNET es la pasarela elegida, pero **la integración de cobro aún no está ha
 
 ## Imágenes
 
-Las tarjetas muestran ilustraciones vectoriales nítidas de envases, con los nombres en español y el logo del negocio. Son ilustraciones de catálogo, no fotografías de los productos reales. Para mostrar envases y etiquetas fieles al producto que vende la tienda, reemplázalas por fotos originales de alta resolución.
+Las tarjetas muestran recortes de los envases originales de la imagen de referencia, ampliados con un filtro de nitidez moderado. Sus etiquetas originales se conservan; los nombres en español aparecen en las tarjetas del catálogo. La captura original limita la nitidez recuperable: una ampliación no puede recrear detalles que no están en los píxeles de origen.
 
 ## Estructura principal
 

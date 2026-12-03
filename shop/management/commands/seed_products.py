@@ -19,7 +19,7 @@ PRODUCTS = (
         "category": Product.Category.JUICE,
         "price": "250",
         "description": "Una mezcla verde para tus días activos.",
-        "image": "products/vital-verde.svg",
+        "image": "products/envase-verde-detox.jpg",
         "collections": ("Detox", "Hidratación", "Bienestar"),
     },
     {
@@ -28,7 +28,7 @@ PRODUCTS = (
         "category": Product.Category.JUICE,
         "price": "250",
         "description": "Un sabor alegre con notas tropicales.",
-        "image": "products/sol-tropical.svg",
+        "image": "products/envase-sunshine-glow.jpg",
         "collections": ("Inmunidad", "Bienestar"),
     },
     {
@@ -37,7 +37,7 @@ PRODUCTS = (
         "category": Product.Category.JUICE,
         "price": "275",
         "description": "Frutas con carácter y mucho color.",
-        "image": "products/frutos-del-bosque.svg",
+        "image": "products/envase-berry-blast.jpg",
         "collections": ("Energía", "Bienestar"),
     },
     {
@@ -46,7 +46,7 @@ PRODUCTS = (
         "category": Product.Category.JUICE,
         "price": "250",
         "description": "Toque cítrico para refrescar tu momento.",
-        "image": "products/citrico-fresco.svg",
+        "image": "products/envase-mango-magic.jpg",
         "collections": ("Energía", "Hidratación"),
     },
     {
@@ -55,7 +55,7 @@ PRODUCTS = (
         "category": Product.Category.SHOT,
         "price": "150",
         "description": "Pequeño, intenso y lleno de sabor.",
-        "image": "products/shot-jengibre.svg",
+        "image": "products/envase-sunshine-glow.jpg",
         "collections": ("Energía", "Detox"),
     },
     {
@@ -64,7 +64,7 @@ PRODUCTS = (
         "category": Product.Category.SHOT,
         "price": "150",
         "description": "Un shot fresco para disfrutar despacito.",
-        "image": "products/shot-verde.svg",
+        "image": "products/envase-verde-detox.jpg",
         "collections": ("Detox", "Hidratación"),
     },
     {
@@ -73,7 +73,7 @@ PRODUCTS = (
         "category": Product.Category.JUICE,
         "price": "275",
         "description": "Una combinación frutal de tono vibrante.",
-        "image": "products/mezcla-rosada.svg",
+        "image": "products/envase-berry-blast.jpg",
         "collections": ("Inmunidad", "Bienestar"),
     },
     {
@@ -82,7 +82,7 @@ PRODUCTS = (
         "category": Product.Category.COMBO,
         "price": "650",
         "description": "Tres sabores para compartir o darte gusto.",
-        "image": "products/combo-frescura.svg",
+        "image": "products/envase-pineapple-mint.jpg",
         "collections": ("Proteína", "Bienestar"),
     },
 )

@@ -16,7 +16,7 @@ class StorefrontTests(TestCase):
             category=Product.Category.JUICE,
             price=Decimal("250.00"),
             description="Jugo fresco",
-            image="products/vital-verde.svg",
+            image="products/envase-verde-detox.jpg",
         )
 
     def test_storefront_renders_products_from_database(self):
@@ -24,7 +24,7 @@ class StorefrontTests(TestCase):
 
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, "Vital Verde")
-        self.assertContains(response, "/static/products/vital-verde.svg")
+        self.assertContains(response, "/static/products/envase-verde-detox.jpg")
 
 
 class OrderTests(TestCase):
@@ -35,7 +35,7 @@ class OrderTests(TestCase):
             category=Product.Category.JUICE,
             price=Decimal("250.00"),
             description="Jugo fresco",
-            image="products/vital-verde.svg",
+            image="products/envase-verde-detox.jpg",
         )
 
     def post_order(self, **overrides):
